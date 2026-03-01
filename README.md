@@ -1,0 +1,1 @@
+[![.NET Search Algorithms - MC/DC Tests](https://github.com/arhamzargham/SoftwareQualityEngineeringAg01/actions/workflows/dotnet-tests.yml/badge.svg)](https://github.com/arhamzargham/SoftwareQualityEngineeringAg01/actions/workflows/dotnet-tests.yml)
