@@ -1,0 +1,11 @@
+C:\Users\Laptop inn\Desktop\SoftwareQualityEngineeringAg01\SearchAlgorithms\bin\Debug\net8.0\SearchAlgorithms.deps.json
+C:\Users\Laptop inn\Desktop\SoftwareQualityEngineeringAg01\SearchAlgorithms\bin\Debug\net8.0\SearchAlgorithms.dll
+C:\Users\Laptop inn\Desktop\SoftwareQualityEngineeringAg01\SearchAlgorithms\bin\Debug\net8.0\SearchAlgorithms.pdb
+C:\Users\Laptop inn\Desktop\SoftwareQualityEngineeringAg01\SearchAlgorithms\obj\Debug\net8.0\SearchAlgorithms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Laptop inn\Desktop\SoftwareQualityEngineeringAg01\SearchAlgorithms\obj\Debug\net8.0\SearchAlgorithms.AssemblyInfoInputs.cache
+C:\Users\Laptop inn\Desktop\SoftwareQualityEngineeringAg01\SearchAlgorithms\obj\Debug\net8.0\SearchAlgorithms.AssemblyInfo.cs
+C:\Users\Laptop inn\Desktop\SoftwareQualityEngineeringAg01\SearchAlgorithms\obj\Debug\net8.0\SearchAlgorithms.csproj.CoreCompileInputs.cache
+C:\Users\Laptop inn\Desktop\SoftwareQualityEngineeringAg01\SearchAlgorithms\obj\Debug\net8.0\SearchAlgorithms.dll
+C:\Users\Laptop inn\Desktop\SoftwareQualityEngineeringAg01\SearchAlgorithms\obj\Debug\net8.0\refint\SearchAlgorithms.dll
+C:\Users\Laptop inn\Desktop\SoftwareQualityEngineeringAg01\SearchAlgorithms\obj\Debug\net8.0\SearchAlgorithms.pdb
+C:\Users\Laptop inn\Desktop\SoftwareQualityEngineeringAg01\SearchAlgorithms\obj\Debug\net8.0\ref\SearchAlgorithms.dll
