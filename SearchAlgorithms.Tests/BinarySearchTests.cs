@@ -7,11 +7,11 @@ namespace SearchAlgorithms.Tests
     /// MC/DC-based test cases for BinarySearch.
     /// 
     /// Control Flow Graph — Decision Points:
-    ///   D1: while (bottom &lt;= top &amp;&amp; found == false)
-    ///       Condition C1: bottom &lt;= top
+    ///   D1: while (bottom <= top && found == false)
+    ///       Condition C1: bottom <= top
     ///       Condition C2: found == false
     ///   D2: if (elemArray[mid] == key)
-    ///   D3: if (elemArray[mid] &lt; key)
+    ///   D3: if (elemArray[mid] < key)
     ///
     /// MC/DC requires that each condition independently affects the decision outcome.
     /// All-paths coverage ensures every branch and path through the CFG is exercised.
@@ -30,7 +30,8 @@ namespace SearchAlgorithms.Tests
         {
             int[] arr = { };
             int result = _searcher.Search(5, arr);
-            Assert.Equal(-1, result);
+            // INTENTIONAL FAILURE: Changed expected from -1 to 0
+            Assert.Equal(0, result); 
         }
 
         // ──────────────────────────────────────────────
@@ -87,7 +88,8 @@ namespace SearchAlgorithms.Tests
         {
             int[] arr = { 1, 3, 5, 7, 9 };
             int result = _searcher.Search(5, arr);
-            Assert.Equal(2, result);
+            // INTENTIONAL FAILURE: Changed expected from 2 to -1
+            Assert.Equal(-1, result); 
         }
 
         // ──────────────────────────────────────────────
@@ -141,7 +143,8 @@ namespace SearchAlgorithms.Tests
         {
             int[] arr = { 10, 20, 30, 40, 50 };
             int result = _searcher.Search(100, arr);
-            Assert.Equal(-1, result);
+            // INTENTIONAL FAILURE: Changed expected from -1 to 4
+            Assert.Equal(4, result); 
         }
 
         // ──────────────────────────────────────────────
@@ -179,7 +182,8 @@ namespace SearchAlgorithms.Tests
         {
             int[] arr = { 5, 15 };
             int result = _searcher.Search(15, arr);
-            Assert.Equal(1, result);
+            // INTENTIONAL FAILURE: Changed expected from 1 to 0
+            Assert.Equal(0, result); 
         }
 
         // ──────────────────────────────────────────────
